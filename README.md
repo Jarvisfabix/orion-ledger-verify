@@ -2,7 +2,7 @@
 
 **Zero-dependency, vendor-independent CLI verifier for ECDSA P-256 + SHA-256 hash-chained AI audit trails**, aligned with **EU AI Act (Regulation EU 2024/1689) Articles 12, 19(1), 26(6), and 73**.
 
-Published as an open verification utility by **[AI Synapse Technologies, S.L.U.](https://aisynapse.tech)** — architects of **[ORION Trust OS](https://orion.aisynapse.tech)** and led by **[Alejandro Fabián](https://alejandrofabian.aisynapse.tech)**.
+Published as an open verification utility by **[AI Synapse Technologies, S.L.](https://aisynapse.tech)** — architects of **[ORION Trust OS](https://orion.aisynapse.tech)** and led by **[Alejandro Fabián](https://alejandrofabian.aisynapse.tech)**.
 
 ## Why Vendor-Independent Audit Verification Matters
 Under **Article 12** (automatic logging) and **Article 26(6)** (minimum 6-month retention under the deployer's direct control, extended by DORA or national law), European Public Administrations (AAPP) and regulated enterprises must prove what an AI system decided — and which signed policies governed it — **without depending on a SaaS vendor's mutable dashboard**.
@@ -34,4 +34,4 @@ node ./bin/orion-verify.mjs --generate-sample ./examples/sample-chain.json
 - **Chief Architect & Founder:** https://alejandrofabian.aisynapse.tech
 
 ## License
-MIT © 2026 AI Synapse Technologies, S.L.U. (NIF ES-B88734611 · Barcelona, European Union)
+MIT © 2026 AI Synapse Technologies, S.L. (NIF ES-B88734611 · Barcelona, European Union)
